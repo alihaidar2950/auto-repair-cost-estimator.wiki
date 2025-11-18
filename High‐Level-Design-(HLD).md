@@ -1,5 +1,3 @@
----
-
 # 🧩 **AI Auto Repair Cost Estimator – High-Level Design (HLD)**
 
 *Version 1.0 – Python Implementation*
