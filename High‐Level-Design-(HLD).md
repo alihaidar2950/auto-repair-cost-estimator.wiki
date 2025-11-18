@@ -1,6 +1,3 @@
-Perfect — here is the **fully formatted, clean, professional Markdown HLD** you can paste **directly into your GitHub Wiki**.
-It is structured exactly like real company HLD documentation.
-
 ---
 
 # 🧩 **AI Auto Repair Cost Estimator – High-Level Design (HLD)**
